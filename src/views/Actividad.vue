@@ -20,9 +20,12 @@ export default {
   data: () => ({
     cuestionario: {
       tema: 'Marco normativo y gestión de riesgos en seguridad privada',
-      titulo: 'Cuestionario',
+      titulo: 'Marco normativo y gestión de riesgos en seguridad privada',
       introduccion:
-        '<b>Objetivo:</b> identificar los conceptos fundamentales relacionados con el marco normativo, la gestión del riesgo, la Seguridad y Salud en el Trabajo y la seguridad privada.',
+        '<b>Objetivo:</b> Identificar los conceptos fundamentales relacionados con el marco normativo, la gestión del riesgo, la Seguridad y Salud en el Trabajo y la seguridad privada.<br><br>' +
+        'Esta actividad le permitirá determinar el grado de apropiación de los contenidos del componente formativo <b>Marco normativo y gestión de riesgos</b>. ' +
+        'Le recomendamos leer el componente antes de comenzar. La actividad es opcional, no es calificable y puede realizarla tantas veces como desee.<br>' +
+        '<b>Instrucciones:</b> Lea la pregunta de cada ítem y seleccione la respuesta correcta.',
       barajarPreguntas: false,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -57,8 +60,7 @@ export default {
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 2,

@@ -255,9 +255,9 @@
               img(src='@/assets/curso/temas/t3/img42.svg', alt='' style="max-width: 85px").m-auto
           .col-xl.mb-4.mb-lg-0
             h4 Recolección y manejo de datos
-            p.mb-0 Se invita a leer el documento "#[b Recolección y manejo de datos]", donde se aborda la gestión de la información generada durante la prestación de servicios de vigilancia, incluyendo la recolección, protección, almacenamiento, cifrado, análisis y disposición de los datos de seguridad. 
+            p.mb-0 Se invita a leer el #[b Anexo 8. Recolección y manejo de datos], donde se aborda la gestión de la información generada durante la prestación de servicios de vigilancia, incluyendo la recolección, protección, almacenamiento, cifrado, análisis y disposición de los datos de seguridad.
           .col-xl-2
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Anexo_8_Recoleccion_manejo_datos.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Anexo_8_Recoleccion_manejo_datos.pdf')" aria-label="Descargar Anexo 8" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
 

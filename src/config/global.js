@@ -218,7 +218,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/622300_CF05_DU.zip',
+        download: 'downloads/622300_CF05_CFA.zip',
       },
       {
         icono: 'fas fa-download',
@@ -472,7 +472,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06. Responsable del Ecosistema Virtual de Recursos Educativos Digitales ',
+            'Profesional 06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
@@ -487,33 +487,9 @@ export default {
       autores: [
         {
           nombre: 'María Angelica Gómez Morales',
-          cargo: 'Experta temático',
+          cargo: 'Experto temático',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
-        },
-        {
-          nombre: 'Ana Roció Rosero Cortes',
-          cargo: 'Experta temático',
-          centro:
-            'Centro de Gestión Administrativa – Regional Distrito Capital',
-        },
-        {
-          nombre: 'Leonardo Camacho Acevedo',
-          cargo: 'Experto temático',
-          centro:
-            'Centro de Gestión Administrativa – Regional Distrito Capital',
-        },
-        {
-          nombre: 'Alba Mireya Orjuela Toro',
-          cargo: 'Experta temático',
-          centro:
-            'Centro de Gestión Administrativa – Regional Distrito Capital',
-        },
-        {
-          nombre: 'Juan Pablo Cristancho Cubillos ',
-          cargo: 'Experto temático',
-          centro:
-            'Centro de Gestión Administrativa – Regional Distrito Capital ',
         },
         {
           nombre: 'Paola Alexandra Moya Peralta',
@@ -563,7 +539,7 @@ export default {
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Maria Carolina Tamayo Lopez',
+          nombre: 'María Carolina Tamayo López',
           cargo: 'Locución',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
@@ -592,13 +568,13 @@ export default {
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Anyerson Wilfredo Pizo Ossa',
+          nombre: 'Daniel Ricardo Mutis Gómez',
           cargo: 'Evaluador para contenidos inclusivos y accesibles',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Daniel Ricardo Mutis Gómez',
+          nombre: 'Anyerson Wilfredo Pizo Ossa',
           cargo: 'Evaluador para contenidos inclusivos y accesibles',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
