@@ -482,7 +482,7 @@
             h4 Formato matriz de probabilidad e impacto
             p.mb-0 Para complementar este tema y desarrollar ejercicios prácticos de valoración de riesgos, consulte el #[b Anexo 1. Formato matriz de probabilidad e impacto], el cual presenta un ejemplo de aplicación de esta metodología.
           .col-xl-2
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Anexo_1_Formato_matriz_probabilidad_impacto.xlsx')" aria-label="Descargar Anexo 1" target="_blank" type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_1_Formato_matriz_probabilidad_impacto.xlsx')" aria-label="Descargar Anexo 1" target="_blank" type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
               span Descargar
               i.fas.fa-file-download
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
@@ -542,7 +542,7 @@
             h4 #[i Bowtie Methodology]
             p.mb-0 Para profundizar en esta metodología, lo invitamos a consultar el #[b Anexo 2. #[i Bowtie Methodology]].
           .col-xl-2
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Anexo_2_Bowtie_Methodology.pdf')" aria-label="Descargar Anexo 2" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_2_Bowtie_Methodology.pdf')" aria-label="Descargar Anexo 2" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
@@ -585,7 +585,7 @@
             h4 Anexo 3. Análisis de riesgos y peligros – HAZOP especializado y liviano
             p.mb-0 Se invita a leer el documento "#[b Análisis de riesgos y peligros – HAZOP especializado y liviano]", donde se aborda la metodología HAZOP para la identificación, evaluación y control de riesgos y peligros en procesos industriales.
           .col-xl-2
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Anexo_3_analisis_riesgos_peligros_especializado_liviano.pdf')" aria-label="Descargar Anexo 3" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_3_analisis_riesgos_peligros_especializado_liviano.pdf')" aria-label="Descargar Anexo 3" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       .call___to_action.mb-5(data-aos="flip-up")
@@ -597,7 +597,7 @@
             h4 Anexo 4. Análisis de seguridad laboral (JSA)
             p.mb-0 Se invita a leer el documento "#[b Análisis de seguridad laboral (JSA)]", donde se presenta un formato estructurado para identificar peligros, evaluar riesgos y definir controles de seguridad antes de ejecutar una tarea.
           .col-xl-2
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Anexo_4_Analisis_seguridad_laboral_JSA.pdf')" aria-label="Descargar Anexo 4" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_4_Analisis_seguridad_laboral_JSA.pdf')" aria-label="Descargar Anexo 4" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
@@ -644,7 +644,7 @@
             h4 #[b #[i Annualized Loss Expectancy (ALE)]]
             p.mb-0 Para profundizar en este tema, consulte el #[b Anexo 5. #[i Annualized Loss Expectancy (ALE) Methodology]].
           .col-xl-2
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Anexo_5_Annualized_Loss_Expectancy_Methodology.pdf')" aria-label="Descargar Anexo 5" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_5_Annualized_Loss_Expectancy_Methodology.pdf')" aria-label="Descargar Anexo 5" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       Separador
@@ -735,7 +735,7 @@
             h4 Matriz de metodología de la evaluación
             p.mb-0 Para ampliar este tema, consulte el #[b Anexo 6. Matriz de metodología de la evaluación de riesgos del Plan de Seguridad].
           .col-xl-2
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Anexo_6_Matriz_metodologia_evaluacion_riesgos_Plan.pdf')" aria-label="Descargar Anexo 6" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_6_Matriz_metodologia_evaluacion_riesgos_Plan.pdf')" aria-label="Descargar Anexo 6" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
@@ -1075,7 +1075,7 @@
             h4 Instructivo para elaborar una lista de chequeo
             p.mb-0 Para complementar este tema, consulte el #[b Anexo 7. Instructivo para elaborar una lista de chequeo], el cual presenta una metodología para diseñar listas de verificación aplicables a la gestión de eventos, emergencias y crisis.
           .col-xl-2
-            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexos/Anexo_7_Instructivo_elaborar_lista_chequeo.pdf')" aria-label="Descargar Anexo 7" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_7_Instructivo_elaborar_lista_chequeo.pdf')" aria-label="Descargar Anexo 7" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       Separador
